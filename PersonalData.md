@@ -9,3 +9,5 @@ This is an overview of the personal data we collect directly on elmah.io and why
 |Created|A date and time is stored on all users in order to see when their trial expires|
 |LastLoggedIn|The last time the user logged in is stored to show organization admins if their users log in or not and not optimize the search user feature to show results from people the logged in first|
 |Name|The users name is stored in order to show a name rather than an email througout both the UI and the notification channels (mail, Slack, etc.).|
+|Timezone|Timezone is used throughout the UI to make sure that dates are handled correct. We store everything in UTC, but need the timezone to convert back to the users time.|
+|FailedLoginAttempts|When a login using username/password fails, we increment a counter on the user.|
