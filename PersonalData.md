@@ -11,3 +11,16 @@ This is an overview of the personal data we collect directly on elmah.io and why
 |Name|The users name is stored in order to show a name rather than an email througout both the UI and the notification channels (mail, Slack, etc.).|
 |Timezone|Timezone is used throughout the UI to make sure that dates are handled correct. We store everything in UTC, but need the timezone to convert back to the users time.|
 |FailedLoginAttempts|When a login using username/password fails, we increment a counter on the user.|
+
+## Organization
+
+|Field|Description|
+|-|-|
+|Name|The name of the organization is stored to be able to generate a correct invoice and to show in different locations on the UI.|
+|Created|A date and time is stored on all organizations in order to see when their trial expires|
+|CompanyName|The name of the organization is stored to be able to generate a correct invoice and since users want their organization named differently than their company name (like if they have more organization on a single company).|
+|Address|The address of the organization is stored to be able to generate a correct invoice.|
+|Zipcode|The zipcode of the organization is stored to be able to generate a correct invoice.|
+|City|The city of the organization is stored to be able to generate a correct invoice.|
+|Country|The country of the organization is stored to be able to generate a correct invoice.|
+|Vat|The vat of the organization is stored to be able to generate a correct invoice.|
