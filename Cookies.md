@@ -1,0 +1,13 @@
+This is an overview of the cookies we use and why.
+
+## User
+
+|Cookie|Description|
+|-|-|
+|.ASPXAUTH|The ASPXAUTH cookie is used to determine if a user is authenticated.|
+|ARRAffinity|ARR Affinity is an Azure feature, ensuring that you hit the same webserver as the previous request.|
+|SimpleAuthentication.MvcCache.NomNomNoms|Store the users session as a cookie, since elmah.io is stateless.|
+|__RequestVerificationToken|Anti forgery token to prevent CSRF attacks.|
+|__cid,_biz_*,_hp2_*|Cookies set by Optimizely. We use Optimizely throughout the main site, blog and documentation site to create AB (split) tests.|
+|intercom-*|Cookies set by Intercom. We use Intercom for user support requests as well as to send transactional emails to users during their trial.|
+
