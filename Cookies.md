@@ -8,6 +8,6 @@ This is an overview of the cookies we use and why.
 |ARRAffinity|ARR Affinity is an Azure feature, ensuring that you hit the same webserver as the previous request.|
 |SimpleAuthentication.MvcCache.NomNomNoms|Store the users session as a cookie, since elmah.io is stateless.|
 |__RequestVerificationToken|Anti forgery token to prevent CSRF attacks.|
-|__cid,_biz_*,_hp2_*|Cookies set by Optimizely. We use Optimizely throughout the main site, blog and documentation site to create AB (split) tests.|
+|__cid,*biz*,*hp2*,optimizely*|Cookies set by Optimizely. We use Optimizely throughout the main site, blog and documentation site to create AB (split) tests.|
 |intercom-*|Cookies set by Intercom. We use Intercom for user support requests as well as to send transactional emails to users during their trial.|
 
