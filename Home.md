@@ -5,3 +5,5 @@ This is the place to go for information related to EU GDPR and elmah.io. Unlike 
 [Personal Data](PersonalData) - An overview of the data we collect about users and why.
 
 [Cookies](Cookies) - An overview of the cookies we use and why.
+
+[Security](Security) - An overview of the components in elmah.io and how they are secured.
