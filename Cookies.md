@@ -5,7 +5,6 @@ This is an overview of the cookies we use and why.
 |Cookie|Description|
 |-|-|
 |.ASPXAUTH|The ASPXAUTH cookie is used to determine if a user is authenticated.|
-|ARRAffinity|ARR Affinity is an Azure feature, ensuring that you hit the same webserver as the previous request.|
 |SimpleAuthentication.MvcCache.NomNomNoms|Store the users session as a cookie, since elmah.io is stateless.|
 |__RequestVerificationToken|Anti forgery token to prevent CSRF attacks.|
 |referrer|We use this cookie to see which referrers are sending traffic to elmah.io. In order to optimize our marketing budget, we need to be able to see what works and what doesn't.|
@@ -13,9 +12,9 @@ This is an overview of the cookies we use and why.
 
 ## Third-party
 
-The following is a list of third-party domains and services we use, that also store cookies.
+The following is a list of third-party services we use, that also store cookies.
 
-|Domain|Description|
+|Service|Description|
 |-|-|
 |Facebook|We use Facebook ads to attract visitors to elmah.io.|
 |Optimizely|We use Optimizely throughout the main site, blog and documentation site to create AB (split) tests.|
@@ -23,3 +22,4 @@ The following is a list of third-party domains and services we use, that also st
 |Google|We use a range of services from Google like Analytics and Adwords (including retargeting).|
 |Wootric|We use Wootric to collect NPS (Net Promoter Score) from users.|
 |Headway|We use Headway to produce a changelog of most changes happening on elmah.io.|
+|Azure|We use Microsoft Azure for our hosting needs. Azure sets a few cookies as well, like the `ARRAffinity` cookie.|
