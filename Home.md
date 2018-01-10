@@ -7,3 +7,5 @@ This is the place to go for information related to EU GDPR and elmah.io. Unlike 
 [Cookies](Cookies) - An overview of the cookies we use and why.
 
 [Security](Security) - An overview of the components in elmah.io and how they are secured.
+
+[Backup](Backup) - An overview of how we back up data.
