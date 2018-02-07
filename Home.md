@@ -20,3 +20,5 @@ As for log data, we are what GDPR calls "data processor". There are a number of 
 [Security](Security) - An overview of the components in elmah.io and how they are secured.
 
 [Backup](Backup) - An overview of how we back up data.
+
+[Data Breach](DataBreach) - An overview of how we would handle a data breach.
