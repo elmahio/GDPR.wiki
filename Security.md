@@ -17,3 +17,7 @@ Data is stored in two different data stores: Elasticsearch and Azure Blob Storag
 Access to Elasticsearch storage is enforced using a range of measures. We restrict which IP's to allow access. We encrypt the communication between the client PC and the storage. In order to access the data, a username and password known only by the DPO needs to be inputted.
 
 Access to Azure blob storage is enforced using 2-factor authentication. All data in blob storage is encrypted at REST. Access requires an access key known only by the DPO.
+
+## Audit Logs
+
+Access to customer data is logged using Windows event log. We are working on an internal support tool, that will provide a more detailed audit log. This log will not only contain information about who accesses customer data, but also which data that are looked at.
