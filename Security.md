@@ -8,6 +8,14 @@ elmah.io consists of a number of microservice. Each service is responsible for o
 
 Services are communicating using either Azure Service Bus or through a service REST API. All communication are routed through either HTTPS or VPN.
 
+## Authentication and Authorization
+
+Authentication on the elmah.io website is performed using either one of the social providers (Facebook, Twitter, etc.) or through a username/password on elmah.io. The customer session is maintained using an authentication cookie.
+
+Customers are responsible for securing their credentials on social media, as well as enable 2-factor authentication and other security measures, implemented by each provider.
+
+As for customers signing up using a username/password, we use best practices for securing these. Passwords are hashed multiple times using a randomly generated salt. We never store the customers inputted password and we are not able to read or send the password through email. If the customer forget the password, there's a reset password feature available. Passwords must be minimum 8 characters long and contain three of the following 4 items: upper case letter, lower case letter, a symbol, a number.
+
 ## Storage
 
 Data is stored in two different data stores: Elasticsearch and Azure Blob Storage. According to GDPR, every company needs to appoint a Data Protection Officer (DPO). We've decided that only the DPO has access to the data stores directly. At elmah.io, the company CEO (Thomas Ardal) is also the DPO.
