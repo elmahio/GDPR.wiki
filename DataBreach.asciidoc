@@ -1,6 +1,6 @@
 This is a description of how we would handle a data breach.
 
-While elmah.io haven't experienced a data breach so far, having a process for handling it, is of high important to us.
+While elmah.io haven't experienced a data breach so far, having a process for handling it, is of high importance to us.
 
 ## Process
 
