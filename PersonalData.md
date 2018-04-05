@@ -61,4 +61,5 @@ When a user ask for deletion, the user data will be deleted from:
 
 - Our database (Elasticsearch)
 - Intercom
+- MailChimp (in case the user signed up for the newsletter)
 - Backups (we don't want to modify already created backup data, why we create a new total backup and delete the old one)
