@@ -52,3 +52,13 @@ We use Mandrill for sending transactional emails. We share the customer email wi
 ## Location of Data
 
 All personal data are stored inside Microsoft's data center in West US. Backups are forwarded to Microsoft's data center in East US. We need to spread across at least two data centers, in order to restore customer data in the case of a data center breakdown.
+
+## Deleting personal data
+
+A user can per request ask to get his/her user deleted. We want this to be a manual process, in order to disallow people from keep signing up for new trials.
+
+When a user ask for deletion, the user data will be deleted from:
+
+- Our database (Elasticsearch)
+- Intercom
+- Backups (we don't want to modify already created backup data, why we create a new total backup and delete the old one)
