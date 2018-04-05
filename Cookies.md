@@ -17,7 +17,6 @@ The following is a list of third-party services we use, that also store cookies.
 |Service|Description|
 |-|-|
 |Facebook|We use Facebook ads to attract visitors to elmah.io.|
-|Optimizely|We use Optimizely throughout the main site, blog and documentation site to create AB (split) tests.|
 |Intercom|We use Intercom for user support requests as well as to send transactional emails to users during their trial.|
 |Google|We use a range of services from Google like Analytics and Adwords (including retargeting).|
 |Wootric|We use Wootric to collect NPS (Net Promoter Score) from users.|
