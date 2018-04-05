@@ -69,3 +69,7 @@ When a user ask for deletion, the user data will be deleted from:
 ## Exporting personal data
 
 All users must be able to export all of the personal data we keep about them. Personal data can be requested through our support and will be delivered as a JSON output from our users database.
+
+## Modification of personal data
+
+The user can modify most of the information collected about them (like name, email, etc.). We have some internal properties which are not visible through the UI (see the first paragraph on this page). These information can be updated by contacting our support.
