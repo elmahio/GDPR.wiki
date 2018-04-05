@@ -27,9 +27,11 @@ This is an overview of the personal data we collect directly on elmah.io and why
 
 ## Access to data
 
-No one in the company has access to Customer Data, unless explicitely approved by the customer in order to carry out support. When the support case is closed, the approval expires and a new approval will be needed for the next support case (even if it is the same customoer).
+No one in the company has access to Log Data, unless explicitely approved by the customer in order to carry out support. When the support case is closed, the approval expires and a new approval will be needed for the next support case (even if it is the same customoer).
 
 We do not allow remote access to our systems, and we only share data with the following entities.
+
+elmah.io employees have access to the users Personal Data through our backoffice system. The user can restrict this access through the elmah.io UI.
 
 ### Thirdparties
 
@@ -63,3 +65,7 @@ When a user ask for deletion, the user data will be deleted from:
 - Intercom
 - MailChimp (in case the user signed up for the newsletter)
 - Backups (we don't want to modify already created backup data, why we create a new total backup and delete the old one)
+
+## Exporting personal data
+
+All users must be able to export all of the personal data we keep about them. Personal data can be requested through our support and will be delivered as a JSON output from our users database.
