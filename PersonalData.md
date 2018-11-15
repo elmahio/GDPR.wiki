@@ -57,7 +57,7 @@ All personal data are stored inside Microsoft's data center in West US. Backups 
 
 ## Deleting personal data
 
-A user can per request ask to get his/her user deleted. We want this to be a manual process, in order to disallow people from keep signing up for new trials.
+All user data is deleted 13 months after signing up, unless the user is part of a paid subscription. If a user wants her/his data deleted before that, she/he can get in contact for a manual deletion. We want this to be a manual process, in order to disallow people from keep signing up for new trials.
 
 When a user ask for deletion, the user data will be deleted from:
 
