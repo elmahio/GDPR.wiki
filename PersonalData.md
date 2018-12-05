@@ -51,6 +51,10 @@ Customers can opt in for our quarterly newsletter. When doing so, we share their
 
 We use Mandrill for sending transactional emails. We share the customer email with Mandrill in order to be able to send the message.
 
+#### Amazon Web Services (AWS)
+
+We use AWS Simple Email Service (SES) for sending transactional emails. We share the customer email with AWS in order to be able to send the message.
+
 ## Location of Data
 
 All personal data are stored inside Microsoft's data center in West US. Backups are forwarded to Microsoft's data center in East US. We need to spread across at least two data centers, in order to restore customer data in the case of a data center breakdown.
