@@ -1,3 +1,5 @@
+> ⚠️ The documents on this wiki represents work-in-progress from the time where we worked on ensuring GDPR compliance. The documents are no longer updated and don't represent an updated state. For the most recent information, please visit our [GDPR Commitment](https://elmah.io/legal/gdpr-commitment/), [Privacy Policy](https://elmah.io/legal/privacy-policy/), [Terms of Use](https://elmah.io/legal/terms-of-use/), and [Sub-Processors](https://elmah.io/legal/sub-processors/).
+
 Being able to restore data in the case of data loss, defect hardware, etc. is essential for a service like elmah.io. We have either backup or replication in place for all data stored on elmah.io.
 
 ## Personal data
