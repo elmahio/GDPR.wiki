@@ -1,3 +1,5 @@
+> ⚠️ The documents on this wiki represents work-in-progress from the time where we worked on ensuring GDPR compliance. The documents are no longer updated and don't represent an updated state. For the most recent information, please visit our [GDPR Commitment](https://elmah.io/legal/gdpr-commitment/), [Privacy Policy](https://elmah.io/legal/privacy-policy/), [Terms of Use](https://elmah.io/legal/terms-of-use/), and [Sub-Processors](https://elmah.io/legal/sub-processors/).
+
 Welcome to the GDPR wiki!
 
 This is the place to go for information related to EU GDPR and elmah.io. Unlike most companies, we want to be 100% transparent about our compliance by providing you with all available information. Nothing is hidden!
